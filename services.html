@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Услуги — ШиГоНи</title>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-square"></span>
+        <span class="logo-text">ШиГоНи</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html" class="nav-link active">Услуги</a>
+        <a href="portfolio.html" class="nav-link">Портфолио</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+      <button type="button" class="btn-primary open-request-modal">Оставить заявку</button>
+    </div>
+  </header>
+
+  <main class="main-page">
+    <div class="container">
+      <div class="page-head">
+        <h1 class="page-title">Услуги</h1>
+        <p class="page-subtitle">Два направления — под задачи музеев, студий<br>и технологических команд.</p>
+      </div>
+
+      <ul class="nav nav-pills services-filter">
+        <li class="nav-item"><button type="button" class="filter-btn active" data-filter="all">Все</button></li>
+        <li class="nav-item"><button type="button" class="filter-btn" data-filter="design">Дизайн</button></li>
+        <li class="nav-item"><button type="button" class="filter-btn" data-filter="media">Медиа</button></li>
+      </ul>
+
+      <div class="row g-4">
+        <div class="col-12 col-lg-6 service-col" data-category="design">
+          <div class="card service-card h-100">
+            <h2 class="service-card-title">ДИЗАЙН</h2>
+            <div class="service-list">
+              <div class="service-row">
+                <span class="service-name">UI/UX</span>
+                <span class="service-desc">интерфейсы, прототипы</span>
+              </div>
+              <div class="service-row">
+                <span class="service-name">Графика</span>
+                <span class="service-desc">полиграфия, цифра</span>
+              </div>
+              <div class="service-row">
+                <span class="service-name">Айдентика</span>
+                <span class="service-desc">знак, система, гайд</span>
+              </div>
+            </div>
+            <div class="service-tools">
+              <span class="tool-chip">Figma</span>
+              <span class="tool-chip">Illustrator</span>
+              <span class="tool-chip">Photoshop</span>
+            </div>
+            <button type="button" class="btn-outline open-request-modal" data-direction="Дизайн">Обсудить проект</button>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg-6 service-col" data-category="media">
+          <div class="card service-card h-100">
+            <h2 class="service-card-title">МЕДИА</h2>
+            <div class="service-list">
+              <div class="service-row">
+                <span class="service-name">Видео</span>
+                <span class="service-desc">съёмка, монтаж</span>
+              </div>
+              <div class="service-row">
+                <span class="service-name">Фото</span>
+                <span class="service-desc">репортаж, предметка</span>
+              </div>
+              <div class="service-row">
+                <span class="service-name">Моушн</span>
+                <span class="service-desc">титры, анимация</span>
+              </div>
+            </div>
+            <div class="service-tools">
+              <span class="tool-chip">Adobe CC</span>
+              <span class="tool-chip">Premiere</span>
+              <span class="tool-chip">Lightroom</span>
+            </div>
+            <button type="button" class="btn-outline open-request-modal" data-direction="Медиа">Обсудить проект</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">© 2026 ШиГоНи</span>
+      <div class="footer-links">
+        <a href="https://vk.ru/nikitashgor" target="_blank" class="footer-link">VK</a>
+        <span class="footer-sep">/</span>
+        <a href="https://www.behance.net/52ec436c" target="_blank" class="footer-link">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-window request-window">
+      <button type="button" class="modal-close" id="closeRequestModal">&times;</button>
+      <form class="request-form" id="requestForm" novalidate>
+        <div class="form-group">
+          <label for="userName">Имя</label>
+          <input type="text" id="userName" placeholder="Введите имя">
+        </div>
+        <div class="form-group">
+          <label for="userEmail">Email</label>
+          <input type="email" id="userEmail" placeholder="Введите email">
+        </div>
+        <div class="form-group">
+          <label for="userDirection">Направление</label>
+          <input type="text" id="userDirection" placeholder="Введите направление">
+        </div>
+        <div class="form-group">
+          <label for="userTask">Задача</label>
+          <textarea id="userTask" rows="4" placeholder="Опишите задачу"></textarea>
+        </div>
+        <button type="submit" class="btn-outline-full">Отправить</button>
+      </form>
+      <div class="request-success">Успешная отправка</div>
+    </div>
+  </div>
+
+  <script src="js/modal.js"></script>
+  <script src="js/services.js"></script>
+</body>
+</html>

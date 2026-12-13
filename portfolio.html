@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Портфолио — ШиГоНи</title>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-square"></span>
+        <span class="logo-text">ШиГоНи</span>
+      </a>
+      <nav class="nav">
+        <a href="services.html" class="nav-link">Услуги</a>
+        <a href="portfolio.html" class="nav-link active">Портфолио</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+      </nav>
+      <button type="button" class="btn-primary open-request-modal">Оставить заявку</button>
+    </div>
+  </header>
+
+  <main class="main-page">
+    <div class="container">
+      <div class="page-head">
+        <h1 class="page-title">Портфолио</h1>
+        <p class="page-subtitle">Избранные кейсы. Нажмите на проект, чтобы увидеть задачу и процесс.</p>
+      </div>
+
+      <section class="portfolio-grid">
+        <article class="case-card case-wide" data-case="1">
+          <div class="case-thumb"><img src="assets/img/case1-1.jpg" alt="Имя на карте"></div>
+          <h2 class="case-title">Айдентика приложения «Имя на карте»</h2>
+          <span class="case-year">2026</span>
+        </article>
+
+        <article class="case-card case-narrow" data-case="2">
+          <div class="case-thumb"><img src="assets/img/case2-1.jpg" alt="Фестиваль Национальных Культур"></div>
+          <h2 class="case-title">Айдентика XVII «Фестиваля Национальных Культур»</h2>
+          <span class="case-year">2026</span>
+        </article>
+
+        <article class="case-card case-half" data-case="3">
+          <div class="case-thumb"><img src="assets/img/case3-1.jpg" alt="Гарри Поттер"></div>
+          <h2 class="case-title">Репортажная съёмка мероприятия «Гарри Поттер»</h2>
+          <span class="case-year">2026</span>
+        </article>
+
+        <article class="case-card case-half" data-case="4">
+          <div class="case-thumb"><img src="assets/img/case4-1.jpg" alt="Семейная фотосессия"></div>
+          <h2 class="case-title">Семейная фотосессия</h2>
+          <span class="case-year">2026</span>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-brand">© 2026 ШиГоНи</span>
+      <div class="footer-links">
+        <a href="https://vk.ru/nikitashgor" target="_blank" class="footer-link">VK</a>
+        <span class="footer-sep">/</span>
+        <a href="https://www.behance.net/52ec436c" target="_blank" class="footer-link">Behance</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="caseModal">
+    <div class="modal-window case-modal-window">
+      <button type="button" class="modal-close" id="closeCaseModal">&times;</button>
+      <div class="case-slider" id="caseSlider"></div>
+    </div>
+  </div>
+
+  <div class="modal-overlay" id="requestModal">
+    <div class="modal-window request-window">
+      <button type="button" class="modal-close" id="closeRequestModal">&times;</button>
+      <form class="request-form" id="requestForm" novalidate>
+        <div class="form-group">
+          <label for="userName">Имя</label>
+          <input type="text" id="userName" placeholder="Введите имя">
+        </div>
+        <div class="form-group">
+          <label for="userEmail">Email</label>
+          <input type="email" id="userEmail" placeholder="Введите email">
+        </div>
+        <div class="form-group">
+          <label for="userDirection">Направление</label>
+          <input type="text" id="userDirection" placeholder="Введите направление">
+        </div>
+        <div class="form-group">
+          <label for="userTask">Задача</label>
+          <textarea id="userTask" rows="4" placeholder="Опишите задачу"></textarea>
+        </div>
+        <button type="submit" class="btn-outline-full">Отправить</button>
+      </form>
+      <div class="request-success">Успешная отправка</div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/portfolio.js"></script>
+</body>
+</html>
